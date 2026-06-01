@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LibraryAPI.Tests/LibraryAPI.Tests.csproj" Id="36e8691c-4f88-4b72-bd89-a8412c6966a6" />
+  <Project Path="LibraryAPI/LibraryAPI.csproj" />
+</Solution>
